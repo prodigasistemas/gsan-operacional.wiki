@@ -45,4 +45,12 @@ Permite analisar a conformidade das amostras coletadas.
 
 * Despesa decorrente do Fator de Potência Elétrica
 * Rede instalada
-* 
+* Conformidade de demanda de potência elétrica contratada
+* Macromedidores
+* Índice de Clientes com Precariedade de Abastecimento de ÁGUA
+* Índice de Eficiência de Retirada de Vazamento (prazo: 24h) (%)
+* Índice de Conformidade da Qualidade ÁGUA
+* Índice de Eficiência de Retirada de Vazamento (prazo: 24h) (Nº Dias)
+* Prazo Médio de Atendimento de Ordens de Serviço ESGOTO
+* Índice de Tratamento de ESGOTO
+* Taxa de Retirada de Vazamento de ÁGUA
