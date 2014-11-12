@@ -40,3 +40,9 @@ Permite analisar a conformidade das amostras coletadas.
 ### Adutoras e redes de água
 
 ### Produção e distribuição
+
+### Indicadores
+
+* Despesa decorrente do Fator de Potência Elétrica
+* Rede instalada
+* 
