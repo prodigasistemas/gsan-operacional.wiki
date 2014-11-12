@@ -32,6 +32,11 @@ Neste relatório, é possível extrair dados quantitativos ou financeiros.
     * Despesa total em R$
 
 ### Tratamento de esgoto
-Permite analisar a relação entre o volume d esgoto coletado e o tratado.
+Permite analisar a relação entre o volume de esgoto coletado e o tratado.
 
 ### Análise Laboratoriais
+Permite analisar a conformidade das amostras coletadas.
+
+### Adutoras e redes de água
+
+### Produção e distribuição
