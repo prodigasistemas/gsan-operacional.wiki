@@ -16,3 +16,6 @@
 * Macro-medidores
 
 # Produtos Químicos
+Relatórios para análise do uso de produtos químicos.
+
+Neste relatório, é possível extrair dados quantitativos ou financeiros.
