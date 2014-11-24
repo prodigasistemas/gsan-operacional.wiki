@@ -4,3 +4,5 @@ O arquivo [deploy.sh](https://github.com/prodigasistemas/gsan-operacional/blob/m
 * Interrompe a execução do servidor
 * Copia o pacote da aplicação para a pasta de deploys
 * Reinicia o servidor
+
+[[include:https://github.com/prodigasistemas/gsan-operacional/blob/master/scripts/deploy.sh]]
