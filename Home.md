@@ -21,7 +21,7 @@ https://github.com/prodigasistemas/gsan-operacional/blob/master/scripts/datasour
 Essa parte é simples:
 
 * Clone o projeto
-* Crie o pacote war (mvm package) ou adicione pela IDE ao servidor
+* Crie o pacote war (mvn package) ou adicione pela IDE ao servidor
 * Inicie o servidor
 
 Observações: O [gsan-persistence](https://github.com/prodigasistemas/gsan-persistence) é quem possui as configurações de banco de dados.
