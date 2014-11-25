@@ -24,4 +24,6 @@ Essa parte é simples:
 * Crie o pacote war (mvm package) ou adicione pela IDE ao servidor
 * Inicie o servidor
 
-Observações: O [gsan-persistence](https://github.com/prodigasistemas/gsan-persistence) é quem possui as configurações de banco de dados. E o arquivo [persistence.xml](https://github.com/prodigasistemas/gsan-persistence/blob/master/src/main/resources/META-INF/persistence.xml) é quem aponta para o datasource configurado anteriormente (java:jboss/datasources/GsanDS)
+Observações: O [gsan-persistence](https://github.com/prodigasistemas/gsan-persistence) é quem possui as configurações de banco de dados.
+
+E o arquivo [persistence.xml](https://github.com/prodigasistemas/gsan-persistence/blob/master/src/main/resources/META-INF/persistence.xml) é quem aponta para o datasource configurado anteriormente (java:jboss/datasources/GsanDS)
