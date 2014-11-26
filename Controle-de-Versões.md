@@ -4,4 +4,4 @@
 
 ### gsan-operacional-2.0.0 [2014-11-24]
 * Melhorias
-  * Migração tecnologica do operacional
+  * Migração tecnológica do operacional
