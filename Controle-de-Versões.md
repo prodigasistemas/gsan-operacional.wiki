@@ -1,4 +1,4 @@
-### gsan-operacional-2.0.2 [2014-11-26]
+### gsan-operacional-2.0.2 [2014-12-01]
 * Melhorias
   * Tipificar as horas paradas (#32)
 
