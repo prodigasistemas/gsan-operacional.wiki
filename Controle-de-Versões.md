@@ -1,3 +1,8 @@
+### gsan-operacional-2.0.3 [2014-12-01]
+* Correção
+  * Correção na geração do relatório de análise de energia (#34)
+  * Alteração de sessionScoped para viewScoped (#35)
+
 ### gsan-operacional-2.0.2 [2014-12-01]
 * Melhorias
   * Tipificar as horas paradas (#32)
