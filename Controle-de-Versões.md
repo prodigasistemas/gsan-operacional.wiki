@@ -1,4 +1,12 @@
-### gsan-operacional-2.0.3 [2014-12-01]
+### gsan-operacional-2.0.5 [2014-12-16]
+* Correção
+  * Ajuste na geracao do relatorio de unidades operacionais (#38)
+* Melhoria
+  * Relatorio de unidades consumidoras sem contrato (#37)
+
+### gsan-operacional-2.0.5 [2014-12-16]
+
+### gsan-operacional-2.0.3 [2014-12-05]
 * Correção
   * Correção na geração do relatório de análise de energia (#34)
   * Alteração de sessionScoped para viewScoped (#35)
