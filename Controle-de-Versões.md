@@ -4,7 +4,9 @@
 * Melhoria
   * Relatorio de unidades consumidoras sem contrato (#37)
 
-### gsan-operacional-2.0.5 [2014-12-16]
+### gsan-operacional-2.0.4 [2014-12-10]
+* Melhoria
+  * Verificar se existe unidade consumidora na carga do arquivo de energia (#36)
 
 ### gsan-operacional-2.0.3 [2014-12-05]
 * Correção
