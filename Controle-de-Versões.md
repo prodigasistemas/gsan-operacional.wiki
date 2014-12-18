@@ -1,3 +1,7 @@
+### gsan-operacional-2.0.6 [2014-12-18]
+* Melhoria
+  * Relatório de horas trabalhadas e paradas (#22)
+
 ### gsan-operacional-2.0.5 [2014-12-16]
 * Correção
   * Ajuste na geracao do relatorio de unidades operacionais (#38)
