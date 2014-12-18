@@ -1,4 +1,6 @@
 ### gsan-operacional-2.0.6 [2014-12-18]
+* Correção
+  * Dados de energia não estavam sendo importados (#39)
 * Melhoria
   * Relatório de horas trabalhadas e paradas (#22)
 
