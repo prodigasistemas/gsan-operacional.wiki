@@ -1,3 +1,7 @@
+### gsan-operacional-2.0.7 [2015-01-02]
+* Melhoria
+  * Exibir apenas as UCs ativas e sem contrato (#40)
+
 ### gsan-operacional-2.0.6 [2014-12-18]
 * Correção
   * Dados de energia não estavam sendo importados (#39)
