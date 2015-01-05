@@ -1,3 +1,9 @@
+### gsan-operacional-2.0.8 [2015-01-05]
+* Melhoria
+  * Inserir data da geração dos relatórios
+  * Detalhar as horas trabalhadas por CMB (#41)
+  * Bloquear o cadastro de uma UC com código existente (#42)
+
 ### gsan-operacional-2.0.7 [2015-01-02]
 * Melhoria
   * Exibir apenas as UCs ativas e sem contrato (#40)
