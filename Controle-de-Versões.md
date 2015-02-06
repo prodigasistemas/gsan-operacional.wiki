@@ -1,3 +1,7 @@
+### gsan-operacional-2.0.9 [2015-02-06]
+* Melhoria
+  * Ajuste no lançamento de consumo de produtos químicos e relatórios (#43)
+
 ### gsan-operacional-2.0.8 [2015-01-05]
 * Melhoria
   * Inserir data da geração dos relatórios
