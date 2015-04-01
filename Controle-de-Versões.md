@@ -1,3 +1,7 @@
+### gsan-operacional-2.0.10 [2015-04-01]
+* Melhoria
+  * Ajuste na geração do relatório de rede instalada (#44)
+
 ### gsan-operacional-2.0.9 [2015-02-06]
 * Melhoria
   * Ajuste no lançamento de consumo de produtos químicos e relatórios (#43)
