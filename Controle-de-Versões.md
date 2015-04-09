@@ -1,3 +1,7 @@
+### gsan-operacional-2.0.11 [2015-04-09]
+* Correção
+  * Erro ao gerar o relatório financeiro de produtos químicos
+
 ### gsan-operacional-2.0.10 [2015-04-01]
 * Melhoria
   * Ajuste na geração do relatório de rede instalada (#44)
