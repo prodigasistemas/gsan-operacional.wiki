@@ -1,3 +1,7 @@
+### gsan-operacional-2.0.12 [2015-05-14]
+* Correção
+  * Falha na edição de unidades consumidoras de energia (#47)
+
 ### gsan-operacional-2.0.11 [2015-04-09]
 * Correção
   * Erro ao gerar o relatório financeiro de produtos químicos
