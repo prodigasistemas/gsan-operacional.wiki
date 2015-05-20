@@ -1,3 +1,9 @@
+### [gsan-operacional-2.0.13](https://github.com/prodigasistemas/gsan-operacional/milestones/2.0.13) [2015-05-20]
+
+* Correção
+  * Cadastrar movimentação de entrada e saída do volume de água
+  * Ordenar lista de unidades operacionais na tela de movimento de produtos químicos
+
 ### gsan-operacional-2.0.12 [2015-05-14]
 * Correção
   * Falha na edição de unidades consumidoras de energia (#47)
