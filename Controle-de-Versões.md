@@ -1,4 +1,4 @@
-### Link:  [gsan-operacional-2.0.13](https://github.com/prodigasistemas/gsan-operacional/issues?q=milestone%3A2.0.13+is%3Aclosed) [2015-05-20]
+### [gsan-operacional-2.0.13](https://github.com/prodigasistemas/gsan-operacional/issues?q=milestone%3A2.0.13+is%3Aclosed) [2015-05-20]
 
 ### gsan-operacional-2.0.12 [2015-05-14]
 * Correção
